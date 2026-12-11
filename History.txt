@@ -1,0 +1,235 @@
+    1  mkdir devops
+    2  cd devops
+    3  mkdir test1
+    4  cd test1
+    5  nano helloworld.sh
+    6  nano hellow.sh
+    7  git add hellow.sh
+    8  init -b main initialized empty Git repository in /home/AlexONeill7475/DevOpsWeek1/test1/.git/
+    9  git init -b main initialized empty Git repository in /home/AlexONeill7475/DevOpsWeek1/test1/.git/
+   10  git add hellow.sh
+   11  git init -b main initialized empty Git repository in /home/AlexONeill7475/DevOpsWeek1/test1/.git/
+   12  git init -b main
+   13  git add hellow.sh
+   14  nano hellow.sh
+   15  ls
+   16  git add hellow.sh
+   17  git status
+   18  git commit hellow.sh
+   19  ssh-keygen -t ed25519 -C "X00211630@mytudublin.ie"
+   20  nano ~/.ssh/id_ed25519.pub
+   21  git remote add origin git@github.com:AlexONeill7475/DevOpsWeek1.git
+   22  git remote -v
+   23  git commit -m "first version"
+   24  git config --global user.email "X00211630@mytudublin.ie"
+   25  git config --global user.name "Alex ONeill"
+   26  git commit -m "first version"
+   27  git push -u origin main
+   28  nano hellow.sh
+   29  cat hellow.sh
+   30  git add hellow.sh
+   31  git commit -m "second version"
+   32  git push
+   33  cd ~/devops
+   34  mkdir week2
+   35  cd week2
+   36  git init
+   37  git init -b main
+   38  git pull git@github.com:AlexONeill7475/DevOpsWeek1.git main
+   39  nano hellow.sh
+   40  git add .
+   41  git commit -m "third version"
+   42  git remote add origin git@github.com:AlexONeill7475/DevOpsWeek1.git
+   43  git push -u origin main
+   44  git branch -m main
+   45  git push -u origin main
+   46  git log --oneline
+   47  git tag -a ver1 FIRST_CODE -m "72cd727"
+   48  git tag -a ver1 72cd727
+   49  git tag -a ver2 28a4c19
+   50  git tag -a ver3 d074859
+   51  git log
+   52  git remote add origin https://github.com/AlexONeill7475/DevOpsWeek1.git
+   53  git push -u origin main
+   54  git push origin --tags
+   55  git tag
+   56  git tag -a ver1 72cd727 -m "first version"
+   57  git tag -a ver2 28a4c19 -m "second version"
+   58  git tag -a ver3 d074859 -m "third version"
+   59  git push -u origin main
+   60  git push origin --tags
+   61  git tag
+   62  cd ~/devops
+   63  mkdir week2tag
+   64  cd week2tag
+   65  git init
+   66  git config --global init.defaulBranch main
+   67  git init
+   68  git remote add origin git@gitgub.com:AlexONeill7475/DevOpsWeek1.git
+   69  git fetch --tags
+   70  git remote set-url origin github.com:AlexONeill7475/DevOpsWeek1.git
+   71  git fetch origin --tags
+   72  git remote set-url origin git@github.com:AlexONeill7475/DevOpsWeek1.git
+   73  git fetch origin --tags
+   74  git checkout -b tag-test ver1
+   75  nano hellow.sh
+   76  git add .
+   77  git commit -m "tag test"
+   78  git push -u origin tag-test
+   79  git clone https://github.com/AlexONeill7475/DevOpsWeek1.git
+   80  cd DevOpsWeek1
+   81  git switch -c CR101
+   82  vi cr101.sh
+   83  git add cr101
+   84  git add CR101
+   85  git add cr101.sh
+   86  git commit -m cr101.sh -m "cr101"
+   87  git push origin CR101
+   88  git remote set-url origin git@github.com:AlexONeill7475/DevOpsWeek1.git
+   89  git push origin CR101
+   90  git switch -c CR102
+   91  vi cr102.sh
+   92  git add cr102.sh
+   93  git commit -m cr102.sh -m "cr102"
+   94  git push origin CR102
+   95  cd ~
+   96  git clone git@github.com:AlexONeill7475/DevOpsWeek1.git lab3a-merge
+   97  cd lab3a-merge
+   98  git pull origin main
+   99  git checkout main
+  100  hit merge origin/CR102
+  101  git merge origin/CR102
+  102  git push -u origin main
+  103  git push origin --delete CR102
+  104  cd ~
+  105  ssh-keygen -t ed25519 -C "Neilzer7475" -f ~/.ssh/id_ed25519_neilzer
+  106  cat ~/.ssh/id_ed25519_neilzer.pub
+  107  ssh -T -i ~/.ssh/id_ed25519_neilzer -o IdentitiesOnly=yes git@github.com
+  108  git clone https://github.com/AlexONeill7475/DevOpsWeek1.git lab3b
+  109  cd lab3b
+  110  git remote set-url origin git@github.com:AlexONeill7475/DevOpsWeek1.git
+  111  git config core.sshCommand "ssh -i ~/.ssh/id_ed25519_neilzer -o IdentitiesOnly=yes"
+  112  git config user.name "Neilzer7475"
+  113  git config user.email "Neilzer7475@gmail.com"
+  114  git checkout main
+  115  git pull origin main
+  116  git switch -c CR103
+  117  vi cr103.sh
+  118  git add cr103.sh
+  119  git commit -m "CR103 pushed by Neilzer7475"
+  120  git push origin CR103
+  121  git checkout main
+  122  git pull origin main
+  123  vi hellow.sh
+  124  git add hellow.sh
+  125  git commit -m "CR104 pushed by Neilzer7475"
+  126  git push origin main
+  127  git clone git@github.com:AlexONeill7475/devopsProj.git
+  128  cd devopsProj
+  129  git checkout -b main
+  130  git config user.name "AlexONeill"
+  131  git config user.email "X00211630@mytudublin.ie"
+  132  vi count1.sh
+  133  vi count2.sh
+  134  vi count3.sh
+  135  vi count4.sh
+  136  vi count5.sh
+  137  vi count6.sh
+  138  vi count7.sh
+  139  vi count8.sh
+  140  vi count9.sh
+  141  vi count10.sh
+  142  bash count1.sh
+  143  git add .
+  144  git commit -m "create 10 scripts"
+  145  git push -u origin main
+  146  git clone git@github.com:pearse1104/x00211630.git
+  147  cd x00211630
+  148  git checkout -b main
+  149  echo "Hello from Alex" > hello.txt
+  150  git add hello.txt
+  151  git commit -m "Add hello.txt"
+  152  git push -u origin main
+  153  git clone git@github.com:pearse1104/CA1-SOFTWARE
+  154  cd CA1-SOFTWARE
+  155  bash user-setup.sh
+  156  cd user-setup.sh
+  157  l
+  158  git init
+  159  ~ cd
+  160  git init
+  161  ~ cd
+  162  git remote add git@github.com:AlexONeill7475/devopsCA1sw.git 
+  163  git remote add second git@github.com:AlexONeill7475/devopsCA1sw.git
+  164  git remote -v
+  165  git push origin main
+  166  git push second main
+  167  git checkout main
+  168  git pull origin main
+  169  git switch -c user-setup.sh
+  170  git add user-setup.sh
+  171  git commit -m
+  172  git commit -m "test"
+  173  git add user.txt
+  174  git commit -m user.txt -m "user.txt"
+  175  git push origin user.txt
+  176  ~ cd
+  177  git config user.name AlexONeill
+  178  git config user.email X00211630@mytudublin.ie
+  179  git remote add second git@github.com:AlexONeill7475/devopsCA1sw.git
+  180  git remote -v
+  181  git push origin main
+  182  git push second main
+  183  git push origin main
+  184  git checkout -b main
+  185  git clone git@github.com:pearse1104/x00211630.git
+  186  cd cd x00211630
+  187  cd x00211630
+  188  git checkout main
+  189  git pull origin main
+  190  git switch -c myCA1branch
+  191  vi user.txt
+  192  git add user.txt
+  193  git commit -m user.txt -m "version2"
+  194  git push origin user.txt
+  195  history > history.txt
+  196  git add history.txt
+  197  git commit -m history.txt -m "history"
+  198  git push
+  199  git push --set-upstream origin myCA1branch
+  200  history > history.txt
+  201  git push --set-upstream origin devopsCA1sw
+  202  git push origin
+  203  git push --set-upstream origin user-setup.sh
+  204  git init
+  205  git clone git@github.com:pearse1104/DevOpsCA2q2.git
+  206  cd DevOpsCA2q2
+  207  cd ~
+  208  git clone git@github.com:pearse1104/DevOpsCA1q1.git
+  209  git clone git@github.com:pearse1104/DevOpsCA2q1.git
+  210  cd DevOpsCA2q1
+  211  git init
+  212  vi validate-data.sh
+  213  mkdir -p .github/workflows
+  214  vi .github/workflows/bash-ci.yml
+  215  git add validate-data.sh
+  216  git add .github/workflows/bash-ci.yml
+  217  git commit -m "First"
+  218  git push -u origin main
+  219  git push DevOpsCA2q1
+  220  git branch -M main
+  221  git remote add origin git@github.com:AlexONeill7475/DevOpsCA2q1.git
+  222  git config user.name "Alex ONeill"
+  223  git config user.email "X00211630@mytudublin.ie"
+  224  git remote add origin main git@github.com:AlexONeill7475/DevOpsCA2q1.git
+  225  git remote add git@github.com:AlexONeill7475/DevOpsCA2q1.git
+  226  git remote add origin git@github.com:AlexONeill7475/DevOpsCA2q1.git
+  227  git push -u origin main
+  228  git status
+  229  git push
+  230  git push -u origin main
+  231  git push -u origin main git@github.com:AlexONeill7475/DevOpsCA2q1.git
+  232  git push origin git@github.com:AlexONeill7475/DevOpsCA2q1.git
+  233  l
+  234  whoami > Me.txt
+  235  history > History.txt
